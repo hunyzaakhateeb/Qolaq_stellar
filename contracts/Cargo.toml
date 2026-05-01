@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+  "qolaq-pool",
+]
+
+[profile.release]
+opt-level = "z"
+codegen-units = 1
+lto = true
+panic = "abort"
+strip = "symbols"
